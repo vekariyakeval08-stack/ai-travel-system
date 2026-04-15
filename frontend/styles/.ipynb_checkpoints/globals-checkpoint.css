@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(-45deg, #ff9a9e, #a1c4fd, #ffb199);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% }
+  50% { background-position: 100% }
+  100% { background-position: 0% }
+}
+
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.loginBox {
+  padding: 40px;
+  border-radius: 20px;
+  backdrop-filter: blur(20px);
+  background: rgba(255,255,255,0.2);
+  text-align: center;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  padding: 15px;
+  background: rgba(255,255,255,0.3);
+  display: flex;
+  justify-content: space-between;
+}
+
+.chatbox {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+}
+
+.message-wrapper {
+  display: flex;
+  margin: 10px 0;
+}
+
+.message-wrapper.user {
+  justify-content: flex-end;
+}
+
+.message {
+  padding: 10px 15px;
+  border-radius: 10px;
+  background: white;
+}
+
+.message-wrapper.user .message {
+  background: linear-gradient(45deg, #ff0844, #ffb199);
+  color: white;
+}
+
+.input-area {
+  display: flex;
+  padding: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+}
+
+button {
+  cursor: pointer;
+}

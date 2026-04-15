@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+langchain
+redis
+weaviate-client
+sentence-transformers
+langchain-community
+langchain-openai
